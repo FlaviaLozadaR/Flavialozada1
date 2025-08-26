@@ -1,11 +1,11 @@
-using Microsoft.AspNetCore.Mvc;
-using RandomNumbersApi.Models;
-using System.Security.Cryptography;
-using System.Text;
+using Microsoft.AspNetCore.Mvc; //Framework para crear APIs web
+using RandomNumbersApi.Models; // 
+using System.Security.Cryptography; //Para generación criptográfica segura
+using System.Text; //para manipulacion de strings 
 
 namespace RandomNumbersApi.Controllers;
 
-[ApiController]
+[ApiController] //marca la clase
 [Route("random")] // La ruta base queda /random/...
 public class Flavialozada1 : ControllerBase   // el nombre de tu clase
 {
