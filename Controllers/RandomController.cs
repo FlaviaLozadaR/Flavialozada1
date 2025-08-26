@@ -7,7 +7,7 @@ namespace RandomNumbersApi.Controllers;
 
 [ApiController]
 [Route("random")] // La ruta base queda /random/...
-public class Flavialozada1 : ControllerBase   // 👈 el nombre de tu clase
+public class Flavialozada1 : ControllerBase   // el nombre de tu clase
 {
     // GET /random/number  (entero no negativo)
     // GET /random/number?min=10&max=50  (en rango [min,max])
